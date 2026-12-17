@@ -107,8 +107,8 @@ a.site-reserve { display: grid; place-items: center; width: 115px; height: 30px;
   .site-header__desktop { display: none; }
   .site-header__mobile { min-height: 90px; padding: 5px 20px; display: flex; justify-content: space-between; align-items: center; }
   .site-header__mobile .site-logo, .site-header__mobile .site-logo img { width: 80px; }
-  .site-header__actions { display: flex; align-items: center; gap: 25px; }
-  .site-header__actions button { display: grid; place-items: center; min-height: 50px; min-width: 50px; padding: 0; border: 0; background: none; color: #141210; }
+  .site-header__actions { display: flex; align-items: center; gap: 30px; }
+  .site-header__actions button { display: grid; place-items: center; min-height: 50px; min-width: 50px; padding: 0; border: 0; background: none; color: #000; }
   a.site-reserve { width: 80px; height: 26px; font-size: .75rem; }
   .site-header__dropdown { width: 170px; position: absolute; right: 0; top: 67px; background: var(--red); color: var(--cream); }
   .site-header__dropdown a { display: block; padding: .55rem 2rem .55rem 3rem; text-decoration: none; }

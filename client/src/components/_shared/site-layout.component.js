@@ -1,7 +1,7 @@
 import Head from "next/head";
 import Image from "next/image";
 import Link from "next/link";
-import { Facebook, Instagram, Mail, MapPin, Menu, Phone, SquareX } from "lucide-react";
+import { Facebook, Instagram, Mail, MapPin, Phone, SquareX } from "lucide-react";
 import { useRef, useState } from "react";
 import {
   ADDRESS, BASE_URL, CONTACT_EMAIL, CONTACT_PHONE, EXTERNAL_SITE, NAV_LINKS, PHONE_URL, SITE_NAME,
@@ -44,7 +44,14 @@ function Header() {
         <Logo />
         <div className="site-header__actions">
           <button type="button" ref={toggle} aria-label="Basculer le menu" aria-expanded={menuOpen} aria-controls="navigation-mobile" onClick={() => setMenuOpen(!menuOpen)}>
-            {menuOpen ? <SquareX size={25} /> : <Menu size={27} strokeWidth={3} />}
+            {menuOpen ? <SquareX size={25} aria-hidden="true" /> : (
+              <svg width="25" height="25" viewBox="0 0 25 25" fill="currentColor" aria-hidden="true">
+                <rect x="1.5" y="1.5" width="22" height="3" rx=".8" />
+                <rect x="1.5" y="7.75" width="22" height="3" rx=".8" />
+                <rect x="1.5" y="14.25" width="22" height="3" rx=".8" />
+                <rect x="1.5" y="20.5" width="22" height="3" rx=".8" />
+              </svg>
+            )}
           </button>
           <Link className="site-reserve" href="/reservations" onClick={() => setMenuOpen(false)}>Réserver</Link>
         </div>
