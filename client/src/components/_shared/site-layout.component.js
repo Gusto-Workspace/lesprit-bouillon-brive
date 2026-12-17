@@ -101,10 +101,12 @@ function Footer() {
 }
 
 export default function SiteLayout({ title, children, technical = false }) {
+  const pageTitle = technical ? `${title} — ${SITE_NAME}` : `${title} - L'esprit Bouillon`;
+
   return (
     <>
       <Head>
-        <title>{title} — {SITE_NAME}</title>
+        <title>{pageTitle}</title>
         <meta name="description" content="Réservez votre table à L’Esprit Bouillon, à Brive-la-Gaillarde." />
         <meta name="viewport" content="width=device-width, initial-scale=1" />
         <link rel="icon" href="/img/logo-lespritbouillon.svg" />

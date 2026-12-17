@@ -47,7 +47,13 @@ a { color: inherit; }
 .site-skip { position: absolute; z-index: 20; left: 1rem; top: .5rem; transform: translateY(-160%); background: var(--paper); padding: .6rem; }
 .site-skip:focus { transform: none; }
 
-.site-header { position: relative; z-index: 2; background: var(--cream); }
+.site-header {
+  position: relative;
+  z-index: 2;
+  background: var(--cream);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
 .site-header__desktop {
   display: grid;
   grid-template-columns: 35% 10% 35%;
