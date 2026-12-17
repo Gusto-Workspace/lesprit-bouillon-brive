@@ -126,7 +126,6 @@ function BankHoldForm({ reservationId, reservationUrl, data }) {
       <PaymentElement options={{ wallets: { link: "never" } }} />
       {error && <p className="bouillon-booking__error" role="alert">{error}</p>}
       <button className="bouillon-flow-primary" type="submit" disabled={!stripe || !elements || loading}><CreditCard size={18} />{loading ? "Validation en cours…" : "Valider la carte"}</button>
-      <p className="bouillon-bank-form__secure">Vos données bancaires sont traitées par Stripe.</p>
     </form>
   );
 }
