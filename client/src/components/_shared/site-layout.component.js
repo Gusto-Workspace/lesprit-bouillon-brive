@@ -35,7 +35,10 @@ function Header() {
       <nav className="site-header__desktop" aria-label="Navigation principale">
         <div className="site-header__links"><NavigationLinks links={NAV_LINKS.slice(0, 3)} /></div>
         <Logo priority />
-        <div className="site-header__links"><NavigationLinks links={NAV_LINKS.slice(3)} /><Link className="site-reserve" href="/reservations">Réserver</Link></div>
+        <div className="site-header__right">
+          <div className="site-header__links"><NavigationLinks links={NAV_LINKS.slice(3)} /></div>
+          <div className="site-header__reservation"><Link className="site-reserve" href="/reservations">Réserver</Link></div>
+        </div>
       </nav>
       <div className="site-header__mobile">
         <Logo />
