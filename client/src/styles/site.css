@@ -116,6 +116,11 @@ a.site-reserve { display: grid; place-items: center; width: 115px; height: 30px;
   .site-header__dropdown a:hover { background: var(--red-dark); }
 }
 
+@media (width < 768px) {
+  .site-header__mobile { padding-left: 18px; }
+  .site-header__actions button { transform: translateY(-2px); }
+}
+
 @media (min-width: 768px) and (max-width: 1024px) {
   .site-header__mobile { min-height: 150px; padding-left: 12.7%; }
   .site-header__mobile .site-logo, .site-header__mobile .site-logo img { width: 100px; }
