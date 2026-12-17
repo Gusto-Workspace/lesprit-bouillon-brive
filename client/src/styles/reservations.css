@@ -1,0 +1,117 @@
+.bouillon-booking { width: min(100% - 40px, 960px); margin: 0 auto; padding: 40px 0 64px; }
+.bouillon-booking__heading { text-align: center; margin-bottom: 26px; }
+.bouillon-display { color: var(--red); line-height: 1.16; }
+.bouillon-booking__heading h2 { margin: 0 0 10px; text-transform: uppercase; font-size: clamp(1.7rem, 3vw, 2.35rem); }
+.bouillon-booking__heading p { margin: 0; color: var(--muted); line-height: 1.5; }
+
+.bouillon-booking-steps { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); border-block: 1px solid var(--line); margin-bottom: 24px; }
+.bouillon-booking-steps button { display: flex; align-items: center; justify-content: center; gap: 9px; color: var(--muted); background: none; border: 0; border-bottom: 2px solid transparent; padding: 10px 6px; }
+.bouillon-booking-steps .is-active { border-bottom-color: var(--red); color: var(--red); font-weight: 700; }
+.bouillon-booking-steps .is-done { color: var(--red); }
+.bouillon-booking-steps small { font-size: .92em; }
+.bouillon-booking-steps span { display: grid; place-items: center; width: 25px; height: 25px; border: 1px solid var(--line); border-radius: 50%; }
+.bouillon-booking-steps .is-active span { background: var(--red); color: var(--cream); border-color: var(--red); }
+.bouillon-booking__layout { display: grid; grid-template-columns: minmax(0, 1.65fr) minmax(0, 1fr); align-items: start; gap: 22px; }
+.bouillon-booking__main, .bouillon-booking-summary, .reservation-panel { border: 1px solid var(--line); background: var(--paper); padding: clamp(17px, 4vw, 31px); }
+.bouillon-booking-summary { background: transparent; padding: 26px; border-top: 3px solid var(--red); }
+.bouillon-booking-summary h3 { margin: 0 0 20px; color: var(--red); font-size: 1.3rem; }
+.bouillon-booking-summary__line { display: flex; align-items: center; gap: 11px; margin: 13px 0; }
+.bouillon-booking-summary__line svg { color: var(--red); flex: 0 0 21px; }
+.bouillon-booking-summary__line small { display: block; margin-top: 4px; color: var(--muted); }
+.bouillon-booking-summary__rule { border-top: 1px solid var(--line); margin-top: 20px; }
+
+.bouillon-guest-picker, .bouillon-calendar, .bouillon-time-picker { margin-bottom: 19px; }
+.bouillon-guest-picker > label, .bouillon-calendar > label, .bouillon-time-picker > label { display: block; font-size: 1.07rem; font-weight: 700; margin-bottom: 9px; }
+.bouillon-guest-picker > div { display: flex; align-items: center; justify-content: space-between; gap: .75rem; border: 1px solid var(--line); padding: 3px; width: min(100%, 243px); }
+.bouillon-guest-picker button { background: transparent; color: var(--red); border: 0; display: grid; place-items: center; width: 44px; height: 42px; }
+.bouillon-guest-picker button:hover { background: var(--cream); }
+.bouillon-calendar .react-calendar { width: 100%; color: var(--ink); border: 1px solid var(--line); font-family: inherit; background: transparent; }
+.bouillon-calendar .react-calendar__tile { min-height: 38px; color: var(--ink); padding: 5px 1px; border-radius: 2px; }
+.bouillon-calendar .react-calendar__tile:disabled { background: transparent; color: #94877c; }
+.bouillon-calendar .react-calendar__tile--now { background: #f0dfc7; }
+.bouillon-calendar .react-calendar__tile--active,
+.bouillon-calendar .react-calendar__tile--active:enabled:hover,
+.bouillon-calendar .react-calendar__tile--active:enabled:focus { background: var(--red); color: var(--cream); }
+.bouillon-calendar .react-calendar__navigation { margin: 0; border-bottom: 1px solid var(--line); }
+.bouillon-calendar .react-calendar__navigation button { color: var(--red); font-weight: 700; min-width: 33px; }
+.bouillon-calendar .react-calendar__navigation button:disabled { color: var(--muted); background: transparent; }
+.bouillon-calendar .react-calendar__month-view__weekdays { color: var(--muted); font-size: .7rem; }
+.bouillon-calendar abbr { text-decoration: none; }
+.bouillon-meal-toggle { display: grid; grid-template-columns: 1fr 1fr; margin-bottom: 20px; border: 1px solid var(--line); }
+.bouillon-meal-toggle button, .bouillon-time-picker button { border: 0; background: transparent; min-height: 40px; color: var(--red); }
+.bouillon-meal-toggle button:hover, .bouillon-time-picker button:hover { background: var(--cream); }
+.bouillon-time-picker button { border: 1px solid var(--line); padding: 6px 10px; border-radius: 2px; }
+.bouillon-time-picker button small { display: block; margin-top: 3px; }
+.bouillon-time-picker > div { display: flex; flex-wrap: wrap; align-items: center; gap: 7px; min-height: 29px; }
+.bouillon-time-picker p { display: flex; align-items: center; gap: 7px; margin: 0; color: var(--muted); }
+.bouillon-meal-toggle button.is-active, .bouillon-time-picker button.is-active { color: var(--cream); background: var(--red); }
+
+.bouillon-booking__continue, .bouillon-button, .bouillon-flow-primary,
+.bouillon-flow-actions > *, .bouillon-customer-form__actions button, .bouillon-waitlist__actions button,
+.bouillon-pending-modal__actions button, .bouillon-manage__edit-actions button,
+.bouillon-manage__confirm-actions button {
+  display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 44px;
+  padding: .65rem 1rem; background: var(--red); color: var(--cream); border: 1px solid var(--red);
+  border-radius: 2px; font-weight: 700; text-decoration: none;
+}
+.bouillon-booking__continue { width: 100%; }
+.bouillon-button--outline, .bouillon-customer-form__actions button:first-child, .bouillon-waitlist__actions button:last-child, .bouillon-pending-modal__actions button:first-child {
+  background: transparent; color: var(--red);
+}
+button.bouillon-booking__continue:disabled, button.bouillon-flow-primary:disabled, .bouillon-customer-form__actions button:disabled { opacity: .48; }
+.bouillon-booking__continue:enabled:hover, .bouillon-flow-primary:enabled:hover, .bouillon-flow-actions > a:hover { background: var(--red-dark); }
+.bouillon-customer-form { display: grid; gap: 14px; }
+.bouillon-customer-form h3 { font-size: 1.55rem; margin: 0 0 6px; }
+.bouillon-customer-form__grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+.bouillon-booking-field, .bouillon-customer-form__message { display: grid; gap: 6px; }
+.bouillon-booking-field input, .bouillon-customer-form__message textarea { width: 100%; min-width: 0; border: 1px solid var(--line); border-radius: 2px; padding: 10px 11px; color: var(--ink); background: white; }
+.bouillon-customer-form__message textarea { resize: vertical; }
+.bouillon-customer-form__actions, .bouillon-flow-actions, .bouillon-manage__edit-actions, .bouillon-manage__confirm-actions, .bouillon-waitlist__actions, .bouillon-pending-modal__actions { display: flex; flex-wrap: wrap; gap: 10px; }
+.bouillon-booking__error { color: var(--red); line-height: 1.45; }
+.bouillon-booking-confirmation, .bouillon-flow-status, .booking-unavailable { text-align: center; }
+.bouillon-booking-confirmation > svg, .bouillon-flow-status > svg { color: var(--red); }
+.bouillon-booking-confirmation p, .bouillon-flow-status p { line-height: 1.55; }
+.bouillon-flow-status .bouillon-flow-actions { justify-content: center; }
+.booking-unavailable { width: min(100% - 40px, 780px); min-height: 180px; margin: auto; padding: 44px 0; }
+.booking-unavailable a, .bouillon-manage__contact a { color: var(--red); }
+
+.reservation-panel { width: min(100% - 40px, 710px); margin: 35px auto 55px; }
+.bouillon-flow-status h2 { color: var(--red); margin: 12px 0; }
+.bouillon-bank-form { display: grid; gap: 17px; }
+.bouillon-bank-form__intro, .bouillon-bank-form__amount { display: flex; align-items: center; gap: 12px; }
+.bouillon-bank-form__intro svg { color: var(--red); flex: 0 0 auto; }
+.bouillon-bank-form__amount { justify-content: space-between; background: var(--cream); padding: 10px 14px; }
+.bouillon-bank-form__secure { text-align: center; color: var(--muted); margin: 0; font-size: .9rem; }
+.bouillon-bank-form__intro p, .bouillon-flow-alert p { margin: 0; line-height: 1.5; }
+.bouillon-manage h2, .bouillon-manage h3, .bouillon-waitlist strong { color: var(--red); }
+.bouillon-manage__details, .bouillon-waitlist__details, .bouillon-pending-modal__summary { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; margin: 16px 0; }
+.bouillon-manage__details > *, .bouillon-waitlist__details > *, .bouillon-pending-modal__summary > * { min-width: 0; border: 1px solid var(--line); padding: 10px; overflow-wrap: anywhere; }
+.bouillon-waitlist__details p, .bouillon-manage__details p { margin: 4px 0 0; }
+.bouillon-waitlist__details span, .bouillon-manage__details span, .bouillon-pending-modal__summary small { display: block; margin-bottom: 3px; }
+.bouillon-manage__pill { background: var(--cream); padding: .25rem .55rem; border: 1px solid var(--line); }
+.bouillon-manage__edit-form, .bouillon-manage__confirm { margin-top: 20px; border-top: 1px solid var(--line); padding-top: 16px; }
+.bouillon-manage__action { margin-top: 20px; padding: 18px; border: 1px solid var(--line); background: var(--cream); }
+.bouillon-manage__action > svg { color: var(--red); }
+.bouillon-manage__contact { line-height: 1.6; overflow-wrap: anywhere; }
+.bouillon-flow-alert, .bouillon-booking-return { display: flex; align-items: center; gap: 9px; border: 1px solid var(--line); background: var(--cream); padding: 10px 13px; margin: 14px 0; }
+.bouillon-flow-alert--error, .bouillon-booking-return--error { color: var(--red); border-color: #b27868; }
+.bouillon-flow-alert svg { flex: 0 0 auto; }
+.bouillon-pending-modal { position: fixed; inset: 0; z-index: 10; display: grid; place-items: center; padding: 16px; }
+.bouillon-pending-modal__backdrop { position: absolute; inset: 0; background: #21120fbf; }
+.bouillon-pending-modal__panel { z-index: 1; background: var(--paper); border-top: 4px solid var(--red); width: min(100%, 560px); padding: clamp(15px, 5vw, 28px); max-height: 90vh; overflow-y: auto; }
+.bouillon-pending-modal__eyebrow { color: var(--red); text-transform: uppercase; font-size: .84rem; }
+.animate-spin { animation: spin 1s linear infinite; }
+@keyframes spin { to { transform: rotate(360deg); } }
+@media (prefers-reduced-motion: reduce) { .animate-spin { animation: none; } }
+
+@media (max-width: 680px) {
+  .bouillon-booking { width: calc(100% - 28px); padding: 25px 0 37px; }
+  .bouillon-booking__heading { margin-bottom: 17px; }
+  .bouillon-booking__layout { grid-template-columns: minmax(0, 1fr); gap: 15px; }
+  .bouillon-booking-steps { margin-bottom: 15px; }
+  .bouillon-booking-steps button { gap: 5px; font-size: .85rem; justify-content: center; }
+  .bouillon-booking-steps span { width: 20px; height: 20px; }
+  .bouillon-booking-summary { padding: 17px; }
+  .reservation-panel { width: calc(100% - 28px); margin: 20px auto 34px; }
+  .bouillon-customer-form__grid { grid-template-columns: 1fr; }
+}
